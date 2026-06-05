@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SECOPS: ZERO DAY — CompTIA Security+ SY0-701 Trainer</title>
+<meta name="description" content="An immersive spaced-repetition study game that guarantees Security+ SY0-701 readiness.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛡️</text></svg>">
+</head>
+<body>
+  <header id="hud"><!-- HUD rendered by game.js --></header>
+  <main id="view"><!-- screens rendered here --></main>
+
+  <div id="toast-stack"></div>
+  <div id="modal-root"></div>
+
+  <!-- Question + acronym data (load first; each appends to window globals) -->
+  <script src="data/q_domain1.js"></script>
+  <script src="data/q_domain2.js"></script>
+  <script src="data/q_domain3.js"></script>
+  <script src="data/q_domain4.js"></script>
+  <script src="data/q_domain5.js"></script>
+  <script src="data/acronyms.js"></script>
+
+  <!-- Engine -->
+  <script src="js/srs.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/game.js"></script>
+
+  <noscript><p style="padding:40px;text-align:center">This trainer requires JavaScript.</p></noscript>
+</body>
+</html>
