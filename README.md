@@ -110,3 +110,5 @@ Pure vanilla JS — no build step, no dependencies, runs from `file://`.
 
 *Built as a study tool. It complements, but doesn't replace, official CompTIA objectives
 and hands-on practice. Now go defend the network, analyst.* 🛡️
+
+> **Related:** [[2026-06-04 - SECOPS Zero Day - Security+ Study Game]] — build log and design notes for this game.
